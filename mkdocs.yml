@@ -1,0 +1,88 @@
+site_name: Grant Bignell — Big Talk Brand Wiki
+site_description: The living knowledge base for Grant Bignell's brand, frameworks, offers, and voice.
+site_author: Grant Bignell
+docs_dir: wiki
+site_dir: site
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: black
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: black
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.highlight
+    - search.share
+    - content.tooltips
+    - toc.follow
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+plugins:
+  - search:
+      lang: en
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - admonition
+  - attr_list
+
+nav:
+  - Home: index.md
+  - Identity:
+    - Positioning & Brand Name: identity/positioning.md
+    - Origin Story: identity/origin-story.md
+    - Founder Profile: identity/founder-profile.md
+    - Values: identity/values.md
+  - Audience:
+    - ICP & Segments: audience/icp-and-segments.md
+    - Buyers vs Recipients: audience/buyers-vs-recipients.md
+    - Language Patterns: audience/language-patterns.md
+    - Objections: audience/objections.md
+  - Offers:
+    - Offer Architecture: offers/offer-architecture.md
+    - Between the 20s (Presentation): offers/between-the-20s-presentation.md
+    - Workshops: offers/workshops.md
+    - Life Plan (One-to-One): offers/life-plan-one-to-one.md
+    - Youth Program: offers/youth-program.md
+    - Men's Health Tours: offers/mens-health-tours.md
+  - Voice:
+    - Voice Guide: voice/voice-guide.md
+    - Signature Phrases: voice/signature-phrases.md
+  - Proof:
+    - Results & Proof Points: proof/results-and-proof-points.md
+    - Testimonials: proof/testimonials.md
+  - Market:
+    - Market Context: market/market-context.md
+    - Competitive Positioning: market/competitive-positioning.md
+  - Strategy:
+    - Growth Thesis: strategy/growth-thesis.md
+    - Messaging & Positioning: strategy/messaging-and-positioning-strategy.md
+    - Digital Presence: strategy/digital-presence.md
+  - Frameworks:
+    - Between the 20s: frameworks/between-the-20s.md
+    - Game Plan for Life: frameworks/game-plan-for-life.md
+    - Honest Feedback: frameworks/honest-feedback.md
+    - The Emotional Check-In: frameworks/emotional-check-in.md
+    - Build Your Teams: frameworks/build-your-teams.md
+  - Meta:
+    - Change Log: log.md

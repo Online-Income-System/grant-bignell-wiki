@@ -1,0 +1,31 @@
+# Environment
+.env
+
+# Claude local settings (may contain keys)
+.claude/
+
+# Private source material — transcripts stay local only
+# (one transcript contains Grant's login credentials — never push this)
+raw-sources/
+
+# MkDocs build output
+site/
+
+# Deploy artifacts
+*.zip
+
+# Website (separate work-in-progress, not part of the wiki repo yet)
+website/
+
+# Stray local git scaffolding (safe to delete locally)
+test-git-check/
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+*.egg-info/
+
+# macOS
+.DS_Store
+.AppleDouble
